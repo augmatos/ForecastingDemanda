@@ -1,0 +1,36 @@
+# Dados (baixe o dataset do Kaggle e coloque na pasta data/)
+data/*.csv
+data/*.zip
+data/*.json
+data/*.parquet
+
+# Modelos treinados (regenerados pelo notebook)
+models/*.pkl
+models/*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Manter pastas vazias no repositório
+!data/.gitkeep
+!models/.gitkeep
